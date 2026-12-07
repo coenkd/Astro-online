@@ -12,14 +12,14 @@ voorbereidende_opdracht_ontstaan_van_leven
 
 ```{toctree}
 :maxdepth: 2
-:caption: Expertgroep Telescoop — natuurkunde
+:caption: Expertgroep Straling - na
 bewoonbaarheid_van_planeten
 atmosfeer_exoplaneet
 ```
 
 ```{toctree}
 :maxdepth: 2
-:caption: Expertgroep Lab — biologie en scheikunde
+:caption: Expertgroep Lab — bio en sk
 expertgroep_prebiotische_chemie
 experiment_damn
 ```
