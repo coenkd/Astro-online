@@ -1,4 +1,4 @@
-# 1. Introductie test
+# 1. Waar gaat deze module over?
 
 Deze module **‘Astrobiologie’** gaat over onze zoektocht naar sporen van leven buiten de aarde. Om deze zoektocht gericht uit te voeren is het van groot belang te weten waar naar gekeken en gezocht moet worden.
 
