@@ -24,7 +24,7 @@ atmosfeer_exoplaneet
 
 ```{toctree}
 :maxdepth: 2
-:caption: Expertgroep Lab — bio en sk
+:caption: Expertgroep Lab - bio en sk
 expertgroep_prebiotische_chemie
 experiment_damn
 ```
