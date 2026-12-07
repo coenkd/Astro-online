@@ -1,4 +1,4 @@
-# 4. Opsporen: hoe zie je het van 12 lichtjaar ver? (atmosferen en spectroscopie)
+# 4. Opsporen van leven
 <span style="color: green;"><em>expertgroep natuurkunde</em></span>
 
 

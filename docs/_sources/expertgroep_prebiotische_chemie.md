@@ -1,4 +1,4 @@
-# 5. Ontstaan: hoe wordt niet-leven leven? (prebiotische chemie)
+# 5. Ontstaan van leven (prebiotische chemie)
 <span style="color: green;"><em>expertgroep biologie en scheikunde</em></span>
 
 ## 5.1 Inleiding
