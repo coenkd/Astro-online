@@ -1,5 +1,4 @@
-# 4. De atmosfeer van een exoplaneet
-
+# 4. Opsporen: hoe zie je het van 12 lichtjaar ver? (atmosferen en spectroscopie)
 <span style="color: green;"><em>expertgroep natuurkunde</em></span>
 
 
