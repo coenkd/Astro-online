@@ -11,7 +11,6 @@ Bekijk de inhoudsopgave maar eens....
 ```{toctree}
 :maxdepth: 2
 :caption: Iedereen
-intro
 astrobiologie_opdracht
 voorbereidende_opdracht_ontstaan_van_leven
 ```
