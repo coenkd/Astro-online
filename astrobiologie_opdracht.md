@@ -72,7 +72,7 @@ Een planeet moet aan bepaalde voorwaarden voldoen om leven mogelijk te maken. We
 $$P_{in} = \frac{L}{4 \pi d^2} \cdot \pi R^2$$
 
 
-8. Toon aan dat het door de planeet uitgestraalde vermogen $( P_{uit} )$ gelijk is aan:
+8. Toon aan dat het door de planeet uitgestraalde vermogen $( P_{uit} )$ gelijk is aan (Wet van Stefan Boltzmann, zwarte straler):
 
 $$
 P_{uit} = 4 \pi R^2 \sigma T^4
