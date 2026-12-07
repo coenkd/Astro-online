@@ -17,14 +17,14 @@ voorbereidende_opdracht_ontstaan_van_leven
 
 ```{toctree}
 :maxdepth: 2
-:caption: Expertgroep Straling - na
+:caption: Expertgroep Straling - natuurkunde
 bewoonbaarheid_van_planeten
 atmosfeer_exoplaneet
 ```
 
 ```{toctree}
 :maxdepth: 2
-:caption: Expertgroep Lab - bio en sk
+:caption: Expertgroep Lab - bio en scheikunde
 expertgroep_prebiotische_chemie
 experiment_damn
 ```
