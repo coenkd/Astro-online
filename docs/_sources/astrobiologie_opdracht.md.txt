@@ -81,7 +81,7 @@ $$
 Met&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; $\sigma = 5{,}67 \times 10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}$
 
 
-9. Ga  uit van stralingsevenwicht ($$P_{in} = P_{uit}$$) en bereken met de gevonden uitdrukking de temperatuur op aarde (gebruik waarden uit BINAS).
+9. Ga  uit van stralingsevenwicht ($P_{in} = P_{uit}$) en bereken met de gevonden uitdrukking de temperatuur op aarde (gebruik waarden uit BINAS).
 
 Een planeet heeft ook een **atmosfeer** nodig om leefbaar te zijn. De massa van een planeet speelt een belangrijke rol bij het behouden van een atmosfeer.
 
