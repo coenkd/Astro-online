@@ -1,4 +1,4 @@
-# 3. Bewoonbaarheid van planeten
+# 3. Overleven
 
 <span style="color: green;"><em>expertgroep natuurkunde</em></span>
 

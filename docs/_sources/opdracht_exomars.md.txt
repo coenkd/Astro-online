@@ -1,4 +1,4 @@
-# III Eindopdracht Exomars
+# Eindopdracht ExoMars
 
 ## Exomars missie van de ESA (European Space Agency)
 
