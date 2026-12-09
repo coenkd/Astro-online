@@ -22,7 +22,7 @@ myst_enable_extensions = [
 
 # -- HTML output -------------------------------------------------------------
 html_theme = 'sphinx_book_theme'
-
+html_title = "NLT module Astrobiologie"
 html_logo = "logo.png"
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
