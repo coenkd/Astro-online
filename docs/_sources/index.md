@@ -34,6 +34,10 @@ experiment_damn
 :caption: Gemengde groepen
 opdracht_luijtenb
 opdracht_Enceladus
+opdracht_europa
+opdracht_k2-18b
+opdracht_titan
+opdracht_trappist1e
 opdracht_exomars
 ```
 

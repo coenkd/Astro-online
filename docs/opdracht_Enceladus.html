@@ -51,7 +51,7 @@
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Zoeken" href="search.html" />
-    <link rel="next" title="Eindopdracht ExoMars" href="opdracht_exomars.html" />
+    <link rel="next" title="Opdracht biosignatures op Europa" href="opdracht_europa.html" />
     <link rel="prev" title="Opdracht biosignatures op Luyten b" href="opdracht_luijtenb.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="nl"/>
@@ -173,6 +173,10 @@
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="opdracht_luijtenb.html">Opdracht biosignatures op Luyten b</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Opdracht biosignatures op Enceladus</a></li>
+<li class="toctree-l1"><a class="reference internal" href="opdracht_europa.html">Opdracht biosignatures op Europa</a></li>
+<li class="toctree-l1"><a class="reference internal" href="opdracht_k2-18b.html">Opdracht biosignatures op K2-18b</a></li>
+<li class="toctree-l1"><a class="reference internal" href="opdracht_titan.html">Opdracht biosignatures op Titan</a></li>
+<li class="toctree-l1"><a class="reference internal" href="opdracht_trappist1e.html">Opdracht biosignatures op TRAPPIST-1e</a></li>
 <li class="toctree-l1"><a class="reference internal" href="opdracht_exomars.html">Eindopdracht ExoMars</a></li>
 </ul>
 
@@ -342,11 +346,26 @@
             <nav aria-label="Page">
                 <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#inleiding">Inleiding</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rolverdeling-en-werkwijze">Rolverdeling en werkwijze</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#de-bewoonbare-zone-van-enceladus">1. De Bewoonbare Zone van Enceladus</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#spectroscopie-en-biosignatures">2. Spectroscopie en Biosignatures</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#a-spectroscopie">a. Spectroscopie</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#b-biosignatures">b. Biosignatures</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#c-onderzoek-welke-factoren-gunstig-zijn-voor-het-bestaan-van-leven-op-dit-hemellichaam-en-welke-factoren-ongunstig-zijn-denk-hierbij-aan">c. Onderzoek welke factoren gunstig zijn voor het bestaan van leven op dit hemellichaam, en welke factoren ongunstig zijn. Denk hierbij aan:</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#c-factoren-voor-en-tegen-leven">c. Factoren voor en tegen leven</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hoe-onderzoek-je-dit">3. Hoe onderzoek je dit?</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#a-cassini">a. Cassini</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#b-wat-cassini-niet-kon">b. Wat Cassini niet kon</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#c-het-vervolgonderzoek">c. Het vervolgonderzoek</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#d-wat-zouden-jullie-meten">d. Wat zouden jullie meten?</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ai-check">4. AI-check</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#a-bedenk-je-eigen-prompts">a. Bedenk je eigen prompts</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#b-zoek-de-controleerbare-beweringen">b. Zoek de controleerbare beweringen</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#c-controleer-ze">c. Controleer ze</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#d-let-hier-speciaal-op">d. Let hier speciaal op</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#product">Product</a></li>
@@ -365,85 +384,171 @@
 <h1>Opdracht biosignatures op Enceladus<a class="headerlink" href="#opdracht-biosignatures-op-enceladus" title="Link to this heading">#</a></h1>
 <section id="inleiding">
 <h2>Inleiding<a class="headerlink" href="#inleiding" title="Link to this heading">#</a></h2>
-<p><strong>Enceladus</strong> bevindt zich mogelijk in de bewoonbare zone van de zon. Maar is deze maan echt geschikt voor leven? Om dit te bepalen, onderzoeken wetenschappers:</p>
+<p>Enceladus is een kleine maan van Saturnus. Uit scheuren bij de zuidpool spuiten geisers waterdamp en ijsdeeltjes de ruimte in, afkomstig uit een oceaan onder de ijskorst. De ruimtesonde Cassini is dwars door die pluimen heen gevlogen. Of deze maan geschikt is voor leven, onderzoeken wetenschappers aan de hand van drie dingen:</p>
 <ul class="simple">
-<li><p>de <strong>effectieve zonneflux</strong> (<span class="math notranslate nohighlight">\(S_{\text{eff}}\)</span>),</p></li>
-<li><p>de <strong>atmosfeer</strong>, en allerhande <strong>abiotische factoren</strong></p></li>
-<li><p>mogelijke <strong>biosignatures</strong>: chemische sporen die kunnen wijzen op leven.</p></li>
+<li><p>de effectieve zonneflux;</p></li>
+<li><p>de atmosfeer en de abiotische factoren;</p></li>
+<li><p>mogelijke biosignatures.</p></li>
 </ul>
-<p>In deze opdracht ga je:</p>
-<ul class="simple">
-<li><p>berekenen of Enceladus zich in de bewoonbare zone bevindt;</p></li>
-<li><p>onderzoeken hoe <strong>spectroscopie</strong> en een missie naar Enceladus kunnen helpen bij het detecteren van biosignatures.</p></li>
-</ul>
+<p>In deze opdracht ga je twee dingen doen:</p>
+<ol class="arabic simple">
+<li><p>berekenen of Enceladus in de bewoonbare zone van de zon ligt;</p></li>
+<li><p>onderzoeken hoe een ruimtemissie kan helpen om daar biosignatures aan te tonen.</p></li>
+</ol>
 </section>
-<hr class="docutils" />
+<section id="rolverdeling-en-werkwijze">
+<h2>Rolverdeling en werkwijze<a class="headerlink" href="#rolverdeling-en-werkwijze" title="Link to this heading">#</a></h2>
+<p>In jullie groep zitten leerlingen uit beide expertgroepen. Verdeel deze vijf rollen. Iedereen werkt zijn eigen deel uit en levert dat aan de groep.</p>
+<ol class="arabic simple">
+<li><p><strong>Rekenaar</strong> (Straling) — sectie 1: de bewoonbare zone.</p></li>
+<li><p><strong>Spectroscopist</strong> (Straling) — sectie 2, onderdeel a.</p></li>
+<li><p><strong>Chemicus</strong> (Lab) — sectie 2, onderdeel b.</p></li>
+<li><p><strong>Missiespecialist</strong> — sectie 3.</p></li>
+<li><p><strong>AI-checker</strong> — sectie 4.</p></li>
+</ol>
+<p>Zijn jullie met vier, dan neemt de rekenaar de AI-check erbij; dat is de kortste rol.</p>
+<p>Onderdeel c (gunstige en ongunstige factoren) doen jullie samen, en de conclusie ook. Daar heb je beide expertises voor nodig.</p>
+<p>Leg je eigen deel zo uit aan de rest dat zij het kunnen verdedigen: bij de presentatie kan elke vraag aan elk groepslid gesteld worden.</p>
+<p>Jullie hebben twee lesuren om te werken. In les 3 presenteren jullie. Een werkbare indeling:</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Wanneer</p></th>
+<th class="head"><p>Wat</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Les 1, eerste helft</p></td>
+<td><p>ieder werkt zijn eigen onderdeel uit</p></td>
+</tr>
+<tr class="row-odd"><td><p>Les 1, tweede helft</p></td>
+<td><p>aan elkaar uitleggen; samen de factoren en de conclusie</p></td>
+</tr>
+<tr class="row-even"><td><p>Les 2, eerste helft</p></td>
+<td><p>dia’s maken en de AI-check afronden</p></td>
+</tr>
+<tr class="row-odd"><td><p>Les 2, tweede helft</p></td>
+<td><p>presenteren oefenen zonder aantekeningen</p></td>
+</tr>
+<tr class="row-even"><td><p>Les 3</p></td>
+<td><p>de presentaties</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
 <section id="de-bewoonbare-zone-van-enceladus">
 <h2>1. De Bewoonbare Zone van Enceladus<a class="headerlink" href="#de-bewoonbare-zone-van-enceladus" title="Link to this heading">#</a></h2>
-<p>De <strong>bewoonbare zone</strong> (habitable zone) is het gebied rond een ster waar vloeibaar water op het oppervlak van een planeet zou kunnen bestaan. Dit wordt bepaald door de <strong>effectieve zonneflux</strong> <span class="math notranslate nohighlight">\(S_{\text{eff}}\)</span>. De grenzen zijn:</p>
+<p>De bewoonbare zone is het gebied rond een ster waar vloeibaar water op het oppervlak van een planeet kan bestaan. De grenzen leg je vast met de effectieve zonneflux <span class="math notranslate nohighlight">\(S_{eff}\)</span>: aan de binnenrand geldt <span class="math notranslate nohighlight">\(S_{eff} = 1{,}1\)</span> en aan de buitenrand <span class="math notranslate nohighlight">\(S_{eff} = 0{,}53\)</span>.</p>
+<p>De afstand tot de ster die bij een bepaalde waarde van <span class="math notranslate nohighlight">\(S_{eff}\)</span> hoort, bereken je met:</p>
 <div class="math notranslate nohighlight">
-\[
-0{,}53 \leq S_{\text{eff}} \leq 1{,}1
-\]</div>
-<p>Gebruik de formule:</p>
-<div class="math notranslate nohighlight">
-\[
-d = \sqrt{\frac{L_{\text{ster}}}{L_{\odot} \cdot S_{\text{eff}}}}
-\]</div>
-<p>waarbij:</p>
+\[ d = \sqrt{\frac{L_{ster}}{L_{zon} \cdot S_{eff}}} \]</div>
+<p>Hierin is:</p>
 <ul class="simple">
-<li><p><span class="math notranslate nohighlight">\(d\)</span> = afstand van de bewoonbare zone tot de ster (in AE),</p></li>
-<li><p><span class="math notranslate nohighlight">\(L_{\text{ster}}\)</span> = lichtkracht van de ster (in eenheden van <span class="math notranslate nohighlight">\(L_{\odot}\)</span>),</p></li>
-<li><p><span class="math notranslate nohighlight">\(L_{\odot}\)</span> = lichtkracht van de zon,</p></li>
-<li><p><span class="math notranslate nohighlight">\(S_{\text{eff}}\)</span> = effectieve zonneflux.</p></li>
+<li><p><span class="math notranslate nohighlight">\(d\)</span> de afstand tot de ster in astronomische eenheden (AE);</p></li>
+<li><p><span class="math notranslate nohighlight">\(L_{ster}\)</span> de lichtkracht van de ster;</p></li>
+<li><p><span class="math notranslate nohighlight">\(L_{zon}\)</span> de lichtkracht van de zon;</p></li>
+<li><p><span class="math notranslate nohighlight">\(S_{eff}\)</span> de effectieve zonneflux.</p></li>
 </ul>
-<p><strong>Opdracht:</strong></p>
-<ul class="simple">
-<li><p>Bereken de binnen- en buitenranden van de bewoonbare zone rond de zon met <span class="math notranslate nohighlight">\(S_{\text{eff}} = 1{,}1\)</span> (binnenrand) en <span class="math notranslate nohighlight">\(S_{\text{eff}} = 0{,}53\)</span> (buitenrand).</p></li>
+<ol class="arabic simple">
+<li><p>Bereken de binnenrand en de buitenrand van de bewoonbare zone van de zon.</p></li>
 <li><p>Zoek de werkelijke afstand van Enceladus tot de zon op.</p></li>
-<li><p><strong>Vergelijk</strong>: ligt de maan binnen de bewoonbare zone?</p></li>
-<li><p><strong>Conclusie</strong>: wat betekent dit voor de kans op vloeibaar water en leven?</p></li>
-</ul>
+<li><p>Vergelijk beide en bepaal of de maan binnen de bewoonbare zone ligt.</p></li>
+<li><p>Geef aan wat dit betekent voor vloeibaar water en voor leven.</p></li>
+</ol>
+<p>De gegevens van Enceladus vind je bij <a class="reference external" href="https://science.nasa.gov/saturn/moons/enceladus/">NASA Science</a>; de lichtkracht van de ster hoef je hier niet op te zoeken, want dat is de zon zelf.</p>
+<p>Toch is er vloeibaar water op Enceladus. Zoek uit waar de warmte daarvoor vandaan komt.</p>
 </section>
-<hr class="docutils" />
 <section id="spectroscopie-en-biosignatures">
 <h2>2. Spectroscopie en Biosignatures<a class="headerlink" href="#spectroscopie-en-biosignatures" title="Link to this heading">#</a></h2>
 <section id="a-spectroscopie">
 <h3>a. Spectroscopie<a class="headerlink" href="#a-spectroscopie" title="Link to this heading">#</a></h3>
-<p>Hoe bepalen astronomen via <strong>spectroscopie</strong> welke elementen en moleculen in de atmosfeer van een exoplaneet voorkomen?</p>
+<p>Hoe kunnen onderzoekers met spectroscopie vaststellen welke stoffen in de pluimen van Enceladus zitten?</p>
 </section>
 <section id="b-biosignatures">
 <h3>b. Biosignatures<a class="headerlink" href="#b-biosignatures" title="Link to this heading">#</a></h3>
-<p>Welke <strong>biosignatures</strong> kunnen wijzen op leven, zoals:</p>
-<ul class="simple">
-<li><p>zuurstof (<span class="math notranslate nohighlight">\(\ce{O2}\)</span>),</p></li>
-<li><p>methaan (<span class="math notranslate nohighlight">\(\ce{CH4}\)</span>),</p></li>
-<li><p>waterdamp (<span class="math notranslate nohighlight">\(\ce{H2O}\)</span>)?</p></li>
-</ul>
-<p><strong>Waarom</strong> zijn juist deze moleculen interessant?</p>
+<p>Cassini is dwars door de pluimen gevlogen en heeft gemeten wat erin zit. Zoek op welke stoffen daarbij zijn aangetroffen. Welke daarvan zeggen iets over de bodem van de oceaan, en welke zouden als biosignature kunnen gelden?</p>
+<p>Noem bij elke stof die je als biosignature opvoert ook één manier waarop die stof zónder leven kan ontstaan.</p>
 </section>
-<section id="c-onderzoek-welke-factoren-gunstig-zijn-voor-het-bestaan-van-leven-op-dit-hemellichaam-en-welke-factoren-ongunstig-zijn-denk-hierbij-aan">
-<h3>c. Onderzoek welke factoren gunstig zijn voor het bestaan van leven op dit hemellichaam, en welke factoren ongunstig zijn. Denk hierbij aan:<a class="headerlink" href="#c-onderzoek-welke-factoren-gunstig-zijn-voor-het-bestaan-van-leven-op-dit-hemellichaam-en-welke-factoren-ongunstig-zijn-denk-hierbij-aan" title="Link to this heading">#</a></h3>
+<section id="c-factoren-voor-en-tegen-leven">
+<h3>c. Factoren voor en tegen leven<a class="headerlink" href="#c-factoren-voor-en-tegen-leven" title="Link to this heading">#</a></h3>
+<p>Onderzoek welke factoren op Enceladus gunstig en welke ongunstig zijn voor leven. Betrek daarbij in ieder geval:</p>
 <ul class="simple">
-<li><p>externe energiebronnen (straling van moederster, getijdenkracht, restwarmte, …)</p></li>
-<li><p>temperatuur, aanwezigheid van vloeibaar water</p></li>
-<li><p>energiebronnen voor levensvormen (fotosynthese, chemosynthese, …)</p></li>
-<li><p>geologie: klimaat, bodemgesteldheid, tidal locking, …</p></li>
+<li><p>externe energiebronnen: zonnestraling, getijdenwrijving door Saturnus, restwarmte;</p></li>
+<li><p>temperatuur en vloeibaar water onder de ijskorst;</p></li>
+<li><p>energiebronnen voor leven (fotosynthese, chemosynthese) als er geen licht doordringt;</p></li>
+<li><p>de geologie: contact tussen water en gesteente op de oceaanbodem;</p></li>
+<li><p>het feit dat de maan klein is en snel warmte verliest.</p></li>
 </ul>
 </section>
 </section>
-<hr class="docutils" />
+<section id="hoe-onderzoek-je-dit">
+<h2>3. Hoe onderzoek je dit?<a class="headerlink" href="#hoe-onderzoek-je-dit" title="Link to this heading">#</a></h2>
+<p>Vrijwel alles wat we over Enceladus weten komt van één ruimtesonde: Cassini. Zoek op wanneer die missie liep en hoe hij is geëindigd.</p>
+<section id="a-cassini">
+<h3>a. Cassini<a class="headerlink" href="#a-cassini" title="Link to this heading">#</a></h3>
+<p>Cassini is dwars door de pluimen gevlogen in plaats van te landen. Zoek op waarom dat is gedaan en welk voordeel het heeft om materiaal uit een geiser op te vangen.</p>
+</section>
+<section id="b-wat-cassini-niet-kon">
+<h3>b. Wat Cassini niet kon<a class="headerlink" href="#b-wat-cassini-niet-kon" title="Link to this heading">#</a></h3>
+<p>Cassini was niet gebouwd om naar leven te zoeken; de instrumenten waren ouder dan de ontdekking van de pluimen. Wat had je willen meten dat toen niet kon?</p>
+</section>
+<section id="c-het-vervolgonderzoek">
+<h3>c. Het vervolgonderzoek<a class="headerlink" href="#c-het-vervolgonderzoek" title="Link to this heading">#</a></h3>
+<p>Welk onderzoek aan Enceladus staat op de planning, en met welke missie gaat dat gebeuren? Zoek op wanneer die vertrekt en wanneer hij aankomt. Beschrijf wat daarmee beantwoord kan worden, en welke vraag daarna nog openblijft.</p>
+</section>
+<section id="d-wat-zouden-jullie-meten">
+<h3>d. Wat zouden jullie meten?<a class="headerlink" href="#d-wat-zouden-jullie-meten" title="Link to this heading">#</a></h3>
+<p>Stel dat jullie een nieuwe missie naar Enceladus mogen ontwerpen. Wat zouden jullie meten, met wat voor instrument, en waarom juist dat?</p>
+<p>Noem één meting die de vraag naar leven echt verder helpt. Zeg erbij wat je uit de uitkomst wél kunt concluderen, en wat niet.</p>
+</section>
+</section>
+<section id="ai-check">
+<h2>4. AI-check<a class="headerlink" href="#ai-check" title="Link to this heading">#</a></h2>
+<p>Een chatbot beantwoordt deze opdracht in een paar seconden. Dat mag je gebruiken, op één voorwaarde: je controleert het.</p>
+<section id="a-bedenk-je-eigen-prompts">
+<h3>a. Bedenk je eigen prompts<a class="headerlink" href="#a-bedenk-je-eigen-prompts" title="Link to this heading">#</a></h3>
+<p>Schrijf zelf twee prompts voor een chatbot over jullie doelwit. Bewaar ze letterlijk, met de antwoorden erbij.</p>
+<p>Een bruikbare prompt lokt beweringen uit die je kunt nalopen: getallen, jaartallen, namen van instrumenten, uitspraken over wat er al gemeten is. “Vertel eens iets over dit object” levert dat niet op; daar krijg je een verhaal op terug waar niets aan te controleren valt.</p>
+<p>Levert je prompt niets controleerbaars op, stel hem dan scherper en lever beide versies in.</p>
+</section>
+<section id="b-zoek-de-controleerbare-beweringen">
+<h3>b. Zoek de controleerbare beweringen<a class="headerlink" href="#b-zoek-de-controleerbare-beweringen" title="Link to this heading">#</a></h3>
+<p>Streep in die antwoorden alles aan wat je kunt natrekken: getallen, jaartallen, namen van instrumenten en missies, en uitspraken over wat er al gemeten is. Kies er minstens drie uit.</p>
+</section>
+<section id="c-controleer-ze">
+<h3>c. Controleer ze<a class="headerlink" href="#c-controleer-ze" title="Link to this heading">#</a></h3>
+<p>Zoek die beweringen na in minstens twee bronnen:</p>
+<ul class="simple">
+<li><p>de <strong>missiepagina van NASA</strong> (science.nasa.gov) of <strong>ESA</strong> (esa.int) van de missie die genoemd wordt: daar staan de actuele datums;</p></li>
+<li><p>de pagina van het laboratorium dat de sonde bouwt;</p></li>
+<li><p>een persbericht over de meting waar de AI naar verwijst.</p></li>
+</ul>
+<p>Noteer per bewering: klopt, klopt niet, of valt niet na te gaan. Schrijf bij “klopt niet” op wat er wel klopt en waar je dat gevonden hebt.</p>
+</section>
+<section id="d-let-hier-speciaal-op">
+<h3>d. Let hier speciaal op<a class="headerlink" href="#d-let-hier-speciaal-op" title="Link to this heading">#</a></h3>
+<p>Een chatbot zegt zelden “dat weten we niet” of “dat kan niet”. Let dus op:</p>
+<ul class="simple">
+<li><p>een <strong>schatting of een model</strong> dat als meting wordt gepresenteerd;</p></li>
+<li><p>een <strong>jaartal van een missie</strong> dat achterhaald is;</p></li>
+<li><p>een <strong>aanwijzing</strong> die als ontdekking wordt gepresenteerd.</p></li>
+</ul>
+<p>Kom je geen enkele onjuistheid tegen, kijk dan ook naar wat het antwoord wegláát.</p>
+</section>
+</section>
 <section id="product">
 <h2>Product<a class="headerlink" href="#product" title="Link to this heading">#</a></h2>
-<p>Maak een <strong>PowerPoint-presentatie</strong> (4–6 dia’s) waarin je je bevindingen presenteert:</p>
+<p>Maak een PowerPoint-presentatie van 4 tot 6 dia’s met daarin:</p>
 <ol class="arabic simple">
-<li><p><strong>Introductie</strong>: Wat is Enceladus en waarom is deze planeet interessant?</p></li>
-<li><p><strong>Berekening</strong>: Bewoonbare zone + vergelijking met werkelijke afstand.</p></li>
-<li><p><strong>Spectroscopie en biosignatures</strong>: Hoe onderzoek je de atmosfeer?</p></li>
-<li><p><strong>Gunstige en ongunstige factoren voor leven</strong> op Enceladus.</p></li>
-<li><p><strong>Conclusie</strong>: Wat kun je zeggen over de leefbaarheid van Enceladus?</p></li>
+<li><p>een introductie van Enceladus;</p></li>
+<li><p>de berekening van de bewoonbare zone en de vergelijking met de werkelijke afstand;</p></li>
+<li><p>spectroscopie en mogelijke biosignatures;</p></li>
+<li><p>gunstige en ongunstige factoren voor leven;</p></li>
+<li><p>wat Cassini heeft gemeten en wat er daarna nog nodig is, en jullie eigen voorstel voor een meting;</p></li>
+<li><p>je conclusie over de bewoonbaarheid van Enceladus.</p></li>
 </ol>
-<hr class="docutils" />
+<p>Lever daarnaast je AI-check in: je prompts met de antwoorden erbij, de beweringen die je gecontroleerd hebt en je conclusie per bewering. Eén A4 is genoeg.</p>
+<p>Je presenteert uit je hoofd. De dia’s zijn je houvast, aantekeningen gebruik je niet. Elke vraag kan aan elk groepslid gesteld worden.</p>
 <p>Veel succes!</p>
 </section>
 </section>
@@ -469,11 +574,11 @@ d = \sqrt{\frac{L_{\text{ster}}}{L_{\odot} \cdot S_{\text{eff}}}}
       </div>
     </a>
     <a class="right-next"
-       href="opdracht_exomars.html"
+       href="opdracht_europa.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">volgende</p>
-        <p class="prev-next-title">Eindopdracht ExoMars</p>
+        <p class="prev-next-title">Opdracht biosignatures op Europa</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -496,11 +601,26 @@ d = \sqrt{\frac{L_{\text{ster}}}{L_{\odot} \cdot S_{\text{eff}}}}
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#inleiding">Inleiding</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#rolverdeling-en-werkwijze">Rolverdeling en werkwijze</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#de-bewoonbare-zone-van-enceladus">1. De Bewoonbare Zone van Enceladus</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#spectroscopie-en-biosignatures">2. Spectroscopie en Biosignatures</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#a-spectroscopie">a. Spectroscopie</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#b-biosignatures">b. Biosignatures</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#c-onderzoek-welke-factoren-gunstig-zijn-voor-het-bestaan-van-leven-op-dit-hemellichaam-en-welke-factoren-ongunstig-zijn-denk-hierbij-aan">c. Onderzoek welke factoren gunstig zijn voor het bestaan van leven op dit hemellichaam, en welke factoren ongunstig zijn. Denk hierbij aan:</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#c-factoren-voor-en-tegen-leven">c. Factoren voor en tegen leven</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#hoe-onderzoek-je-dit">3. Hoe onderzoek je dit?</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#a-cassini">a. Cassini</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#b-wat-cassini-niet-kon">b. Wat Cassini niet kon</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#c-het-vervolgonderzoek">c. Het vervolgonderzoek</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#d-wat-zouden-jullie-meten">d. Wat zouden jullie meten?</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ai-check">4. AI-check</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#a-bedenk-je-eigen-prompts">a. Bedenk je eigen prompts</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#b-zoek-de-controleerbare-beweringen">b. Zoek de controleerbare beweringen</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#c-controleer-ze">c. Controleer ze</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#d-let-hier-speciaal-op">d. Let hier speciaal op</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#product">Product</a></li>
