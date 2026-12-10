@@ -1,4 +1,4 @@
-# Opdracht biosignatures op Luyten b
+# Luyten b
 
 ## Inleiding
 

@@ -1,4 +1,4 @@
-# Opdracht biosignatures op Titan
+# Titan
 
 ## Inleiding
 

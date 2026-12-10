@@ -1,4 +1,4 @@
-# Opdracht biosignatures op K2-18b
+# K2-18b
 
 ## Inleiding
 

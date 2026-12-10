@@ -1,4 +1,4 @@
-# Opdracht biosignatures op TRAPPIST-1e
+# TRAPPIST-1e
 
 ## Inleiding
 
