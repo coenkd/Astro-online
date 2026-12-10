@@ -33,12 +33,6 @@ experiment_damn
 :maxdepth: 2
 :caption: Gemengde groepen
 missies
-opdracht_luijtenb
-opdracht_Enceladus
-opdracht_europa
-opdracht_k2-18b
-opdracht_titan
-opdracht_trappist1e
 opdracht_exomars
 ```
 
