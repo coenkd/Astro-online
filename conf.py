@@ -11,6 +11,7 @@ extensions = [
 ]
 
 root_doc = 'index'
+exclude_patterns = ['_build', 'docs', '.venv', 'Thumbs.db', '.DS_Store']
 language = 'nl'
 
 # MyST-extensies
