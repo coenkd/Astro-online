@@ -32,6 +32,7 @@ Jullie hebben twee lesuren om te werken. In les 3 presenteren jullie. Een werkba
 
 ```{toctree}
 :maxdepth: 1
+:hidden:
 
 opdracht_luijtenb
 opdracht_Enceladus
@@ -40,3 +41,12 @@ opdracht_k2-18b
 opdracht_titan
 opdracht_trappist1e
 ```
+
+## De missies
+
+### [Luyten b](opdracht_luijtenb.md)
+### [Enceladus](opdracht_Enceladus.md)
+### [Europa](opdracht_europa.md)
+### [K2-18b](opdracht_k2-18b.md)
+### [Titan](opdracht_titan.md)
+### [TRAPPIST-1e](opdracht_trappist1e.md)
