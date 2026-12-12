@@ -8,36 +8,10 @@ Europa is een van de vier grote manen van Jupiter. Onder een ijskorst van tienta
 - de atmosfeer en de abiotische factoren;
 - mogelijke biosignatures.
 
-In deze opdracht ga je twee dingen doen:
+In deze opdracht ga je twee dingen doen :
 
 1. berekenen of Europa in de bewoonbare zone van de zon ligt;
 2. onderzoeken hoe de missie Europa Clipper kan helpen om daar biosignatures aan te tonen.
-
-## Rolverdeling en werkwijze
-
-In jullie groep zitten leerlingen uit beide expertgroepen. Verdeel deze vijf rollen. Iedereen werkt zijn eigen deel uit en levert dat aan de groep.
-
-1. **Rekenaar** (Straling) — sectie 1: de bewoonbare zone.
-2. **Spectroscopist** (Straling) — sectie 2, onderdeel a.
-3. **Chemicus** (Lab) — sectie 2, onderdeel b.
-4. **Missiespecialist** — sectie 3.
-5. **AI-checker** — sectie 4.
-
-Zijn jullie met vier, dan neemt de rekenaar de AI-check erbij; dat is de kortste rol.
-
-Onderdeel c (gunstige en ongunstige factoren) doen jullie samen, en de conclusie ook. Daar heb je beide expertises voor nodig.
-
-Leg je eigen deel zo uit aan de rest dat zij het kunnen verdedigen: bij de presentatie kan elke vraag aan elk groepslid gesteld worden.
-
-Jullie hebben twee lesuren om te werken. In les 3 presenteren jullie. Een werkbare indeling:
-
-| Wanneer | Wat |
-| --- | --- |
-| Les 1, eerste helft | ieder werkt zijn eigen onderdeel uit |
-| Les 1, tweede helft | aan elkaar uitleggen; samen de factoren en de conclusie |
-| Les 2, eerste helft | dia's maken en de AI-check afronden |
-| Les 2, tweede helft | presenteren oefenen zonder aantekeningen |
-| Les 3 | de presentaties |
 
 ## 1. De Bewoonbare Zone van Europa
 
