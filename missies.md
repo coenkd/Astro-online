@@ -42,15 +42,7 @@ opdracht_titan
 opdracht_trappist1e
 ```
 
-#de-missies h3 {
-    font-size: 1.05rem;
-    margin-top: 0.4rem;
-    margin-bottom: 0.4rem;
-}
-
-#de-missies h3 a {
-    text-decoration: none;
-}
+## De missies
 
 ### [Luyten b](opdracht_luijtenb.md)
 ### [Enceladus](opdracht_Enceladus.md)
