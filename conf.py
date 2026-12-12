@@ -29,6 +29,7 @@ html_css_files = ["custom.css"]
 
 html_theme_options = {
     "navbar_persistent": [],
+    "show_toc_level": 2,
     "repository_url": "https://github.com/coenkd/Astro-online",
     "use_issues_button": True,
     "use_repository_button": False,
