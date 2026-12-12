@@ -1,79 +1,135 @@
-# Opdracht biosignatures op Enceladus
+# Enceladus
 
 ## Inleiding
-**Enceladus** bevindt zich mogelijk in de bewoonbare zone van de zon. Maar is deze maan echt geschikt voor leven? Om dit te bepalen, onderzoeken wetenschappers:
 
-- de **effectieve zonneflux** ($S_{\text{eff}}$),
-- de **atmosfeer**, en allerhande **abiotische factoren**
-- mogelijke **biosignatures**: chemische sporen die kunnen wijzen op leven.
+Enceladus is een kleine maan van Saturnus. Uit scheuren bij de zuidpool spuiten geisers waterdamp en ijsdeeltjes de ruimte in, afkomstig uit een oceaan onder de ijskorst. De ruimtesonde Cassini is dwars door die pluimen heen gevlogen. Of deze maan geschikt is voor leven, onderzoeken wetenschappers aan de hand van drie dingen:
 
-In deze opdracht ga je:
-- berekenen of Enceladus zich in de bewoonbare zone bevindt;
-- onderzoeken hoe **spectroscopie** en een missie naar Enceladus kunnen helpen bij het detecteren van biosignatures.
+- de effectieve zonneflux;
+- de atmosfeer en de abiotische factoren;
+- mogelijke biosignatures.
 
----
+In deze opdracht ga je twee dingen doen:
+
+1. berekenen of Enceladus in de bewoonbare zone van de zon ligt;
+2. onderzoeken hoe een ruimtemissie kan helpen om daar biosignatures aan te tonen.
 
 ## 1. De Bewoonbare Zone van Enceladus
-De **bewoonbare zone** (habitable zone) is het gebied rond een ster waar vloeibaar water op het oppervlak van een planeet zou kunnen bestaan. Dit wordt bepaald door de **effectieve zonneflux** $S_{\text{eff}}$. De grenzen zijn:
 
-$$
-0{,}53 \leq S_{\text{eff}} \leq 1{,}1
-$$
+De bewoonbare zone is het gebied rond een ster waar vloeibaar water op het oppervlak van een planeet kan bestaan. De grenzen leg je vast met de effectieve zonneflux $S_{eff}$: aan de binnenrand geldt $S_{eff} = 1{,}1$ en aan de buitenrand $S_{eff} = 0{,}53$.
 
-Gebruik de formule:
+De afstand tot de ster die bij een bepaalde waarde van $S_{eff}$ hoort, bereken je met:
 
-$$
-d = \sqrt{\frac{L_{\text{ster}}}{L_{\odot} \cdot S_{\text{eff}}}}
-$$
+$$ d = \sqrt{\frac{L_{ster}}{L_{zon} \cdot S_{eff}}} $$
 
-waarbij:
-- $d$ = afstand van de bewoonbare zone tot de ster (in AE),
-- $L_{\text{ster}}$ = lichtkracht van de ster (in eenheden van $L_{\odot}$),
-- $L_{\odot}$ = lichtkracht van de zon,
-- $S_{\text{eff}}$ = effectieve zonneflux.
+Hierin is:
 
-**Opdracht:**
-- Bereken de binnen- en buitenranden van de bewoonbare zone rond de zon met $S_{\text{eff}} = 1{,}1$ (binnenrand) en $S_{\text{eff}} = 0{,}53$ (buitenrand).
-- Zoek de werkelijke afstand van Enceladus tot de zon op.
-- **Vergelijk**: ligt de maan binnen de bewoonbare zone?
-- **Conclusie**: wat betekent dit voor de kans op vloeibaar water en leven?
+- $d$ de afstand tot de ster in astronomische eenheden (AE);
+- $L_{ster}$ de lichtkracht van de ster;
+- $L_{zon}$ de lichtkracht van de zon;
+- $S_{eff}$ de effectieve zonneflux.
 
----
+1. Bereken de binnenrand en de buitenrand van de bewoonbare zone van de zon.
+2. Zoek de werkelijke afstand van Enceladus tot de zon op.
+3. Vergelijk beide en bepaal of de maan binnen de bewoonbare zone ligt.
+4. Geef aan wat dit betekent voor vloeibaar water en voor leven.
+
+De gegevens van Enceladus vind je bij [NASA Science](https://science.nasa.gov/saturn/moons/enceladus/); de lichtkracht van de ster hoef je hier niet op te zoeken, want dat is de zon zelf.
+
+Toch is er vloeibaar water op Enceladus. Zoek uit waar de warmte daarvoor vandaan komt.
 
 ## 2. Spectroscopie en Biosignatures
 
 ### a. Spectroscopie
-Hoe bepalen astronomen via **spectroscopie** welke elementen en moleculen in de atmosfeer van een exoplaneet voorkomen?
+
+Hoe kunnen onderzoekers met spectroscopie vaststellen welke stoffen in de pluimen van Enceladus zitten?
 
 ### b. Biosignatures
-Welke **biosignatures** kunnen wijzen op leven, zoals:
-- zuurstof ($\ce{O2}$),
-- methaan ($\ce{CH4}$),
-- waterdamp ($\ce{H2O}$)?
 
-**Waarom** zijn juist deze moleculen interessant?
+Cassini is dwars door de pluimen gevlogen en heeft gemeten wat erin zit. Zoek op welke stoffen daarbij zijn aangetroffen. Welke daarvan zeggen iets over de bodem van de oceaan, en welke zouden als biosignature kunnen gelden?
 
+Noem bij elke stof die je als biosignature opvoert ook één manier waarop die stof zónder leven kan ontstaan.
 
-### c. Onderzoek welke factoren gunstig zijn voor het bestaan van leven op dit hemellichaam, en welke factoren ongunstig zijn. Denk hierbij aan:
-- externe energiebronnen (straling van moederster, getijdenkracht, restwarmte, …)
-- temperatuur, aanwezigheid van vloeibaar water
-- energiebronnen voor levensvormen (fotosynthese, chemosynthese, …)
-- geologie: klimaat, bodemgesteldheid, tidal locking, …
+### c. Factoren voor en tegen leven
 
+Onderzoek welke factoren op Enceladus gunstig en welke ongunstig zijn voor leven. Betrek daarbij in ieder geval:
 
----
+- externe energiebronnen: zonnestraling, getijdenwrijving door Saturnus, restwarmte;
+- temperatuur en vloeibaar water onder de ijskorst;
+- energiebronnen voor leven (fotosynthese, chemosynthese) als er geen licht doordringt;
+- de geologie: contact tussen water en gesteente op de oceaanbodem;
+- het feit dat de maan klein is en snel warmte verliest.
+
+## 3. Hoe onderzoek je dit?
+
+Vrijwel alles wat we over Enceladus weten komt van één ruimtesonde: Cassini. Zoek op wanneer die missie liep en hoe hij is geëindigd.
+
+### a. Cassini
+
+Cassini is dwars door de pluimen gevlogen in plaats van te landen. Zoek op waarom dat is gedaan en welk voordeel het heeft om materiaal uit een geiser op te vangen.
+
+### b. Wat Cassini niet kon
+
+Cassini was niet gebouwd om naar leven te zoeken; de instrumenten waren ouder dan de ontdekking van de pluimen. Wat had je willen meten dat toen niet kon?
+
+### c. Het vervolgonderzoek
+
+Welk onderzoek aan Enceladus staat op de planning, en met welke missie gaat dat gebeuren? Zoek op wanneer die vertrekt en wanneer hij aankomt. Beschrijf wat daarmee beantwoord kan worden, en welke vraag daarna nog openblijft.
+
+### d. Wat zouden jullie meten?
+
+Stel dat jullie een nieuwe missie naar Enceladus mogen ontwerpen. Wat zouden jullie meten, met wat voor instrument, en waarom juist dat?
+
+Noem één meting die de vraag naar leven echt verder helpt. Zeg erbij wat je uit de uitkomst wél kunt concluderen, en wat niet.
+
+## 4. AI-check
+
+Een chatbot beantwoordt deze opdracht in een paar seconden. Dat mag je gebruiken, op één voorwaarde: je controleert het.
+
+### a. Bedenk je eigen prompts
+
+Schrijf zelf twee prompts voor een chatbot over jullie doelwit. Bewaar ze letterlijk, met de antwoorden erbij.
+
+Een bruikbare prompt lokt beweringen uit die je kunt nalopen: getallen, jaartallen, namen van instrumenten, uitspraken over wat er al gemeten is. "Vertel eens iets over dit object" levert dat niet op; daar krijg je een verhaal op terug waar niets aan te controleren valt.
+
+Levert je prompt niets controleerbaars op, stel hem dan scherper en lever beide versies in.
+
+### b. Zoek de controleerbare beweringen
+
+Streep in die antwoorden alles aan wat je kunt natrekken: getallen, jaartallen, namen van instrumenten en missies, en uitspraken over wat er al gemeten is. Kies er minstens drie uit.
+
+### c. Controleer ze
+
+Zoek die beweringen na in minstens twee bronnen:
+
+- de **missiepagina van NASA** (science.nasa.gov) of **ESA** (esa.int) van de missie die genoemd wordt: daar staan de actuele datums;
+- de pagina van het laboratorium dat de sonde bouwt;
+- een persbericht over de meting waar de AI naar verwijst.
+
+Noteer per bewering: klopt, klopt niet, of valt niet na te gaan. Schrijf bij "klopt niet" op wat er wel klopt en waar je dat gevonden hebt.
+
+### d. Let hier speciaal op
+
+Een chatbot zegt zelden "dat weten we niet" of "dat kan niet". Let dus op:
+
+- een **schatting of een model** dat als meting wordt gepresenteerd;
+- een **jaartal van een missie** dat achterhaald is;
+- een **aanwijzing** die als ontdekking wordt gepresenteerd.
+
+Kom je geen enkele onjuistheid tegen, kijk dan ook naar wat het antwoord wegláát.
 
 ## Product
-Maak een **PowerPoint-presentatie** (4–6 dia's) waarin je je bevindingen presenteert:
 
-1. **Introductie**: Wat is Enceladus en waarom is deze planeet interessant?
-2. **Berekening**: Bewoonbare zone + vergelijking met werkelijke afstand.
-3. **Spectroscopie en biosignatures**: Hoe onderzoek je de atmosfeer?
-4. **Gunstige en ongunstige factoren voor leven** op Enceladus. 
-5. **Conclusie**: Wat kun je zeggen over de leefbaarheid van Enceladus?
+Maak een PowerPoint-presentatie van 4 tot 6 dia's met daarin:
 
----
+1. een introductie van Enceladus;
+2. de berekening van de bewoonbare zone en de vergelijking met de werkelijke afstand;
+3. spectroscopie en mogelijke biosignatures;
+4. gunstige en ongunstige factoren voor leven;
+5. wat Cassini heeft gemeten en wat er daarna nog nodig is, en jullie eigen voorstel voor een meting;
+6. je conclusie over de bewoonbaarheid van Enceladus.
+
+Lever daarnaast je AI-check in: je prompts met de antwoorden erbij, de beweringen die je gecontroleerd hebt en je conclusie per bewering. Eén A4 is genoeg.
+
+Je presenteert uit je hoofd. De dia's zijn je houvast, aantekeningen gebruik je niet. Elke vraag kan aan elk groepslid gesteld worden.
 
 Veel succes!
-
-

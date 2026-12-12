@@ -32,8 +32,7 @@ experiment_damn
 ```{toctree}
 :maxdepth: 2
 :caption: Gemengde groepen
-opdracht_luijtenb
-opdracht_Enceladus
+missies
 opdracht_exomars
 ```
 
